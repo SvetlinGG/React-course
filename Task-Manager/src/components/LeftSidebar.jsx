@@ -1,7 +1,8 @@
 export default function LeftSidebar() {
     return (
-        <div>
-        <svg width={0} height={0} style={{position: 'absolute'}} aria-hidden="true">
+        
+        <>
+          <svg width={0} height={0} style={{position: 'absolute'}} aria-hidden="true">
           <symbol id="i-search" viewBox="0 0 16 16"><path d="M11 11l4 4M12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" /></symbol>
           <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M5.5 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></symbol>
           <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" /></symbol>
@@ -12,8 +13,6 @@ export default function LeftSidebar() {
           <symbol id="i-settings" viewBox="0 0 16 16"><path d="M1 3h14M1 8h14M1 13h14M5 1.500v3M11 6.500v3M6 11.500v3" stroke="currentColor" strokeWidth="1.800" strokeLinecap="round" /></symbol>
           <symbol id="i-signout" viewBox="0 0 16 16"><path fill="currentColor" d="M6 2v2H3v8h3v2H2.500A1.500 1.500 0 0 1 1 12.500v-9A1.500 1.500 0 0 1 2.500 2zM9.500 3L15.500 8l-6 5v-3H5V6h4.500z" /></symbol>
         </svg>
-        <div className="app">
-          {/* Left sidebar */}
           <aside className="panel sidebar">
             <div className="brand">TASKFLOW</div>
             <label className="field search"><svg className="icon " aria-hidden="true"><use href="#i-search" /></svg><input type="search" placeholder="Search" aria-label="Search" /></label>
@@ -36,7 +35,7 @@ export default function LeftSidebar() {
               <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-signout" /></svg><span>Sign out</span></a></li>
             </ul>
           </aside>
-        </div>
-        </div>
+          </>
+       
     );
 }
