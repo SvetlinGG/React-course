@@ -1,0 +1,10 @@
+:root {
+    --panel: #f4f4f4;
+    --line: #dcdcdc;
+    --badge: #e9e9e9;
+    --text: #212121;
+    --text-soft: #444;
+    --muted: #8b8b8b;
+    --blue: #1f7ae0;
+    --ui-font: "Noto Sans", Ubuntu, system-ui, sans-serif;
+}
