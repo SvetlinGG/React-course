@@ -1,0 +1,54 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { border: 0; background: none; color: inherit; cursor: pointer; }
+input, select, textarea, button { font: 600 13px var(--ui-font); color: var(--text-soft); }
+::placeholder { color: var(--muted); opacity: 1; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+
+body {
+  background: #fff;
+  color: var(--text);
+  font: 500 14px/20px Montserrat, system-ui, sans-serif;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr) 350px;
+  gap: 15px;
+  height: 100vh;
+  min-height: 700px;
+  padding: 15px;
+}
+
+/* Shared pieces */
+.panel { display: flex; flex-direction: column; padding: 15px; border-radius: 14px; background: var(--panel); }
+.icon { width: 14px; height: 14px; flex: none; }
+.swatch { width: 14px; height: 14px; flex: none; border-radius: 3px; background: var(--c); }
+.badge {
+  display: inline-grid; place-items: center;
+  min-width: 28px; height: 21px; padding: 0 8px;
+  border-radius: 4px; background: var(--badge);
+  font-size: 11px; font-weight: 600; color: var(--text-soft);
+}
+.field { width: 100%; border: 1px solid var(--line); border-radius: 5px; background: transparent; }
+input[type="checkbox"] { width: 14px; height: 14px; flex: none; accent-color: #0075ff; cursor: pointer; }
+
+/* Sidebar */
+.brand { font-size: 20px; line-height: 20px; color: var(--blue); }
+.search { display: flex; align-items: center; gap: 7px; height: 38px; margin-top: 20px; padding: 0 8px; color: #666; }
+.search .icon { width: 16px; height: 16px; }
+.search input, .add-task input, .subtask-add input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; }
+.search:focus-within, .add-task:focus-within, .subtask-add:focus-within { border-color: var(--blue); }
+.section-title { margin: 14px 0 12px; font-size: 12px; font-weight: 600; line-height: 20px; }
+.nav li + li { margin-top: 5px; }
+.nav a { display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 17px 0 12px; border-radius: 5px; color: var(--text-soft); }
+.nav a:hover, .nav a.active { background: #e9e9e9; }
+.nav .badge { min-width: 36px; margin-left: auto; }
+.nav .active .badge { min-width: 38px; background: #fff; }
+.nav:not(.bottom) { border-bottom: 1px solid var(--line); }
+.lists-title { margin-top: 18px; }
+.lists .badge { min-width: 30px; }
+.add-list { display: flex; align-items: center; gap: 12px; width: 100%; height: 40px; padding: 0 12px; font-weight: 500; font-size: 14px; color: #111; }
+.bottom { margin-top: auto; margin-bottom: -10px; }

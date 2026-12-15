@@ -1,3 +1,4 @@
+import LeftSidebar from "./components/LeftSidebar"
 
 
 function App() {
@@ -5,7 +6,7 @@ function App() {
 
   return (
     <>
-      <h1>Hello my new React Project</h1>
+      <LeftSidebar />
     </>
   )
 }
