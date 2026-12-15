@@ -1,4 +1,5 @@
 import LeftSidebar from "./components/LeftSidebar"
+import TaskList from "./components/TaskList"
 
 
 function App() {
@@ -7,6 +8,8 @@ function App() {
   return (
     <>
       <LeftSidebar />
+
+      <TaskList />
     </>
   )
 }
