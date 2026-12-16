@@ -4,7 +4,13 @@ export default function TaskList() {
     return (
         <main>
         <h1>All</h1>
-        <label className="add-task"><svg className="icon " aria-hidden="true"><use href="#i-plus" /></svg><input type="text" placeholder="Add New Task" aria-label="Add new task" /></label>
+        <label className="add-task"><svg className="icon " aria-hidden="true"><use href="#i-plus" /></svg>
+        <input 
+          className="add-task-input" 
+          type="text" 
+          placeholder="Add New Task" 
+          aria-label="Add new task" />
+          </label>
         <ul className="tasks">
           <li className="task">
             <input type="checkbox" aria-label="Complete one more" />
