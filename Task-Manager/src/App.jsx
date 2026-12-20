@@ -14,13 +14,13 @@ function App() {
     
         <div className="app">
         <LeftSidebar />
-        <TaskDetails />
-        <TaskList />
       <Routes>
+        <Route path='/' element={<TaskList />} />
         <Route path='/login' element={<Login />} />
         <Route path='/register' element={<Register />} />
       </Routes>
-      
+        <TaskDetails />
+
       </div>
     </>
   )

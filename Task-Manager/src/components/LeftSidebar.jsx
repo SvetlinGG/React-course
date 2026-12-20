@@ -21,10 +21,10 @@ export default function LeftSidebar() {
             <label className="field search"><svg className="icon " aria-hidden="true"><use href="#i-search" /></svg><input type="search" placeholder="Search" aria-label="Search" /></label>
             <h2 className="section-title">TASKS</h2>
             <ul className="nav">
-              <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-chevron" /></svg><span>Today</span><span className="badge">12</span></a></li>
-              <li><a href="#" className="active" aria-current="page"><svg className="icon " aria-hidden="true"><use href="#i-list" /></svg><span>All</span><span className="badge">25</span></a></li>
-              <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-calendar" /></svg><span>Calendar</span></a></li>
-              <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-note" /></svg><span>Sticky wall</span></a></li>
+              <li><Link href="/"><svg className="icon " aria-hidden="true"><use href="/" /></svg><span>Today</span><span className="badge">12</span></Link></li>
+              <li><Link to="/" className="active" aria-current="page"><svg className="icon " aria-hidden="true"><use href="/" /></svg><span>All</span><span className="badge">25</span></Link></li>
+              <li><Link href="#"><svg className="icon " aria-hidden="true"><use href="#i-calendar" /></svg><span>Calendar</span></Link></li>
+              <li><Link href="#"><svg className="icon " aria-hidden="true"><use href="#i-note" /></svg><span>Sticky wall</span></Link></li>
             </ul>
             <h2 className="section-title lists-title">LISTS</h2>
             <ul className="nav lists">
