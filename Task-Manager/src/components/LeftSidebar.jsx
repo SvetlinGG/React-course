@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 export default function LeftSidebar() {
     return (
         
@@ -33,10 +34,18 @@ export default function LeftSidebar() {
               <li><button className="add-list" type="button"><svg className="icon " aria-hidden="true"><use href="#i-plus" /></svg>Add new list</button></li>
             </ul>
             <ul className="nav bottom">
-              <li><a href="#login"><svg className="icon " aria-hidden="true"><use href="#i-login" /></svg><span>Login</span></a></li>
-              <li><a href="#register"><svg className="icon " aria-hidden="true"><use href="#i-user-plus" /></svg><span>Register</span></a></li>
-              <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-settings" /></svg><span>Settings</span></a></li>
-              <li><a href="#"><svg className="icon " aria-hidden="true"><use href="#i-signout" /></svg><span>Sign out</span></a></li>
+              <li>
+                <Link to="/login"><svg className="icon " aria-hidden="true"><use href="#i-login" /></svg><span>Login</span></Link>
+                </li>
+              <li>
+                <Link to="/register"><svg className="icon " aria-hidden="true"><use href="#i-user-plus" /></svg><span>Register</span></Link>
+                </li>
+              <li>
+                <Link to="#"><svg className="icon " aria-hidden="true"><use href="#i-settings" /></svg><span>Settings</span></Link>
+                </li>
+              <li>
+                <Link to="/"><svg className="icon " aria-hidden="true"><use href="#i-signout" /></svg><span>Sign out</span></Link>
+                </li>
             </ul>
           </aside>
           </>
