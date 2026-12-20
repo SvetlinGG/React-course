@@ -1,4 +1,6 @@
 import LeftSidebar from "./components/LeftSidebar"
+import Login from "./components/Login";
+import Register from "./components/Register";
 import TaskDetails from "./components/TaskDetails"
 import TaskList from "./components/TaskList";
 import { Route, Routes } from "react-router";
@@ -11,10 +13,12 @@ function App() {
     <>
     
         <div className="app">
+        <LeftSidebar />
+        <TaskDetails />
+        <TaskList />
       <Routes>
-        <Route path="left-sidebar" element={<LeftSidebar />} />
-        <Route path="task-details" element={<TaskDetails />} />
-        <Route path="task-list" element={<TaskList />} />
+        <Route path='/login' element={<Login />} />
+        <Route path='/register' element={<Register />} />
       </Routes>
       
       </div>
