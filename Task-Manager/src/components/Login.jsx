@@ -1,7 +1,10 @@
+import { Link } from 'react-router';
+
 export default function Login() {
     return (
         <section className="panel auth">
-            <h2>Login</h2>
+            <h2>Welcome back</h2>
+            <p className="subtitle">Log in to your account</p>
             <form>
                 <label htmlFor="login-email">Email</label>
                 <input
@@ -26,7 +29,7 @@ export default function Login() {
 
                 <button className="save" type="submit">Login</button>
             </form>
-            <p>Don't have an account? <a href="#register">Register</a></p>
+            <p className="switch">Don't have an account? <Link to="/register">Register</Link></p>
         </section>
     );
 }

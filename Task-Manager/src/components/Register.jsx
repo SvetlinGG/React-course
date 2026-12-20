@@ -1,7 +1,10 @@
+import { Link } from 'react-router';
+
 export default function Register() {
     return (
         <section className="panel auth">
-            <h2>Register</h2>
+            <h2>Create account</h2>
+            <p className="subtitle">Start organizing your tasks</p>
             <form>
                 <label htmlFor="register-email">Email</label>
                 <input
@@ -36,7 +39,7 @@ export default function Register() {
 
                 <button className="save" type="submit">Register</button>
             </form>
-            <p>Already have an account? <a href="#login">Login</a></p>
+            <p className="switch">Already have an account? <Link to="/login">Login</Link></p>
         </section>
     );
 }
