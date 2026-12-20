@@ -6,6 +6,17 @@ export default function Register() {
             <h2>Create account</h2>
             <p className="subtitle">Start organizing your tasks</p>
             <form>
+                <label htmlFor="register-fullname">Full name</label>
+                <input
+                    id="register-fullname"
+                    className="field"
+                    type="text"
+                    name="fullName"
+                    placeholder="John Doe"
+                    autoComplete="name"
+                    required
+                />
+
                 <label htmlFor="register-email">Email</label>
                 <input
                     id="register-email"
