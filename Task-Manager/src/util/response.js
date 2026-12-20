@@ -24,4 +24,10 @@ export default async function request( path = '/', method = 'GET', data = null){
     if (!response.ok){
         throw new Error(`Error: ${response.status}`);
     }
+
+    if ([201, 204].includes(response.status)){
+        return null;
+    }
+
+    return response.json();
 }
