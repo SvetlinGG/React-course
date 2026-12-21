@@ -11,15 +11,20 @@ export default function Register({
         const fullName = formData.get('fullName');
         const email = formData.get('email');
         const password = formData.get('password');
-        comst confirmPassword = formData.get('rePassword')
+        const confirmPassword = formData.get('rePassword')
+
+        console.log(user);
+        
     }
 
 
     return (
+        <>
+        {user && <h3>Welcome, {user.email} !</h3>}
         <section className="panel auth">
             <h2>Create account</h2>
             <p className="subtitle">Start organizing your tasks</p>
-            <form>
+            <form action={registerHandler}>
                 <label htmlFor="register-fullname">Full name</label>
                 <input
                     id="register-fullname"
@@ -66,5 +71,6 @@ export default function Register({
             </form>
             <p className="switch">Already have an account? <Link to="/login">Login</Link></p>
         </section>
+        </>
     );
 }
