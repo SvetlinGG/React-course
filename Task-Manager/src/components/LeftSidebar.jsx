@@ -44,7 +44,7 @@ export default function LeftSidebar() {
                 <Link to="#"><svg className="icon " aria-hidden="true"><use href="#i-settings" /></svg><span>Settings</span></Link>
                 </li>
               <li>
-                <Link to="/"><svg className="icon " aria-hidden="true"><use href="#i-signout" /></svg><span>Sign out</span></Link>
+                <Link to="/logout"><svg className="icon " aria-hidden="true"><use href="#i-signout" /></svg><span>Logout</span></Link>
                 </li>
             </ul>
           </aside>
