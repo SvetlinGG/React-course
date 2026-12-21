@@ -1,6 +1,8 @@
 import { Link } from 'react-router';
 
 export default function Register() {
+
+    
     return (
         <section className="panel auth">
             <h2>Create account</h2>

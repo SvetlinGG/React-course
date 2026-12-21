@@ -1,3 +1,5 @@
+import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
 import LeftSidebar from "./components/LeftSidebar"
 import Login from "./components/Login";
 import Register from "./components/Register";
@@ -7,6 +9,9 @@ import { Route, Routes } from "react-router";
 
 
 function App() {
+
+  const [user, setUser] = useState(null);
+  const navigate = useNavigate();
   
 
   return (
