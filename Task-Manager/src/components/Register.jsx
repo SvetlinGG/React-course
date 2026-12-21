@@ -1,8 +1,20 @@
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 
-export default function Register() {
+export default function Register({
+    user,
+    onRegister
+}) {
 
-    
+    const navigate = useNavigate();
+
+    const registerHandler = (formData) => {
+        const fullName = formData.get('fullName');
+        const email = formData.get('email');
+        const password = formData.get('password');
+        comst confirmPassword = formData.get('rePassword')
+    }
+
+
     return (
         <section className="panel auth">
             <h2>Create account</h2>

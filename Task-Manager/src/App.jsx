@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useState } from 'react';
 import LeftSidebar from "./components/LeftSidebar"
 import Login from "./components/Login";
