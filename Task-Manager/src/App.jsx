@@ -12,6 +12,17 @@ function App() {
 
   const [user, setUser] = useState(null);
   const navigate = useNavigate();
+
+  const userAuthHandler = (userData) => {
+    console.log('User Authenticated:', userData);
+    setUser(userData)
+  }
+
+  const logoutHandler = () => {
+    setUser(null);
+    navigate('/login');
+  }
+  
   
 
   return (
@@ -22,7 +33,7 @@ function App() {
       <Routes>
         <Route path='/' element={<TaskList />} />
         <Route path='/login' element={<Login />} />
-        <Route path='/register' element={<Register />} />
+        <Route path='/register' element={<Register onRegister={userAuthHandler} user={user} />} />
       </Routes>
         <TaskDetails />
 
