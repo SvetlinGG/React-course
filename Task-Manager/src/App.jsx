@@ -6,6 +6,7 @@ import Register from "./components/Register";
 import TaskDetails from "./components/TaskDetails"
 import TaskList from "./components/TaskList";
 import { Route, Routes } from "react-router";
+import Logout from './components/Logout';
 
 
 function App() {
@@ -34,7 +35,7 @@ function App() {
         <Route path='/' element={<TaskList />} />
         <Route path='/login' element={<Login />} />
         <Route path='/register' element={<Register onRegister={userAuthHandler} user={user} />} />
-        <Route path='/logout' element
+        <Route path='/logout' element={<Logout onLogout={logoutHandler} />} />
       </Routes>
         <TaskDetails />
 
