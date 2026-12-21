@@ -34,6 +34,7 @@ function App() {
         <Route path='/' element={<TaskList />} />
         <Route path='/login' element={<Login />} />
         <Route path='/register' element={<Register onRegister={userAuthHandler} user={user} />} />
+        <Route path='/logout' element
       </Routes>
         <TaskDetails />
 
