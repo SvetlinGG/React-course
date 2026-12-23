@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
+import request from '../util/response';
 
 export default function Register({
     user,
@@ -21,6 +23,18 @@ export default function Register({
         if (!email || !password || !fullName){
             return alert('All fields are required!')
         }
+
+        onRegister({email});
+
+        navigate('/');
+
+        useEffect(() => {
+            request(`/users?select=*`, 'POST', {
+                fullName: fullName,
+                email: email,
+                password: password
+            })
+        },[user])
         
     }
 
