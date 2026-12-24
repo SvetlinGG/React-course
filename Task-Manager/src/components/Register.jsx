@@ -50,7 +50,7 @@ export default function Register({
                     className="field"
                     type="text"
                     name="fullName"
-                    placeholder="John Doe"
+                    placeholder="your name here..."
                     autoComplete="name"
                     required
                 />
