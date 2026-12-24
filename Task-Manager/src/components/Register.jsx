@@ -9,7 +9,7 @@ export default function Register({
 
     const navigate = useNavigate();
 
-    const registerHandler = (formData) => {
+    const registerHandler = async (formData) => {
         const fullName = formData.get('fullName');
         const email = formData.get('email');
         const password = formData.get('password');
@@ -24,17 +24,15 @@ export default function Register({
             return alert('All fields are required!')
         }
 
-        onRegister({email});
+        try {
+            await request('users', 'POST', { fullName, email, password});
+            onRegister({email, fullName});
+            navigate('/');
+        } catch (error) {
+            throw new Error(error.message)
+        }
 
-        navigate('/');
-
-        useEffect(() => {
-            request(`/users?select=*`, 'POST', {
-                fullName: fullName,
-                email: email,
-                password: password
-            })
-        },[user])
+        
         
     }
 
