@@ -13,9 +13,7 @@ export default function Register({
         const fullName = formData.get('fullName');
         const email = formData.get('email');
         const password = formData.get('password');
-        const confirmPassword = formData.get('rePassword')
-
-        //console.log(user);
+        const confirmPassword = formData.get('rePassword');
 
         if (password !== confirmPassword){
             return alert('Passwords do not match!')
