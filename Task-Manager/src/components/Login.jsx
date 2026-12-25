@@ -5,6 +5,10 @@ export default function Login() {
 
     const navigate = useNavigate();
 
+    const loginHandler = async () => {
+        
+    }
+
     
     return (
         <section className="panel auth">
