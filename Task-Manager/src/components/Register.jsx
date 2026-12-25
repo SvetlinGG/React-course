@@ -1,6 +1,7 @@
 
 import { Link, useNavigate } from 'react-router';
 import request from '../util/response';
+import { signUp } from '../util/auth';
 
 export default function Register({
     user,
@@ -25,8 +26,12 @@ export default function Register({
         }
 
         try {
-            await request('users', 'POST', { fullName, email, password});
-            onRegister({email, fullName});
+            const result = await signUp(email, password, fullName);
+            onRegister({
+                email: result.user.email,
+                fullName: result.user.user_metadata.full_name,
+                accessToken: result.access_token,
+            })
             navigate('/');
         } catch (error) {
             alert(error.message)
