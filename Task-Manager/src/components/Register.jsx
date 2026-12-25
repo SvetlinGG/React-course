@@ -15,7 +15,7 @@ export default function Register({
         const password = formData.get('password');
         const confirmPassword = formData.get('rePassword')
 
-        console.log(user);
+        //console.log(user);
 
         if (password !== confirmPassword){
             return alert('Passwords do not match!')
@@ -29,7 +29,7 @@ export default function Register({
             onRegister({email, fullName});
             navigate('/');
         } catch (error) {
-            throw new Error(error.message)
+            alert(error.message)
         }
 
         
@@ -39,8 +39,9 @@ export default function Register({
 
     return (
         <>
-        {user && <h3>Welcome, {user.email} !</h3>}
+        
         <section className="panel auth">
+            {user && <h3>Welcome, {user.email} !</h3>}
             <h2>Create account</h2>
             <p className="subtitle">Start organizing your tasks</p>
             <form action={registerHandler}>
