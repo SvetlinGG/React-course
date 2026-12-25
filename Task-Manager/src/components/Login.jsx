@@ -1,6 +1,11 @@
+import { useNavigate } from 'react-router-dom';
 import { Link } from 'react-router';
 
 export default function Login() {
+
+    const navigate = useNavigate();
+
+    
     return (
         <section className="panel auth">
             <h2>Welcome back</h2>
