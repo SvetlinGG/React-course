@@ -1,6 +1,5 @@
 
 import { Link, useNavigate } from 'react-router';
-import request from '../util/response';
 import { signUp } from '../util/auth';
 
 export default function Register({
