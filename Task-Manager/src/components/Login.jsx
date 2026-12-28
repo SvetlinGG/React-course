@@ -1,11 +1,14 @@
 import { useNavigate } from 'react-router';
 import { Link } from 'react-router';
 
-export default function Login() {
+export default function Login({
+    user,
+    onLogin
+}) {
 
     const navigate = useNavigate();
 
-    const loginHandler = async () => {
+    const loginHandler = async (formData) => {
 
     }
 
