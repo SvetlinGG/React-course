@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router';
 import { Link } from 'react-router';
+import { signIn } from '../util/auth';
 
 export default function Login({
     user,
@@ -9,6 +10,20 @@ export default function Login({
     const navigate = useNavigate();
 
     const loginHandler = async (formData) => {
+
+        const email = formData.get('email');
+        const password = formData.get('password');
+
+        try {
+            const result = await signIn(email, password);
+            onLogin({
+                email: result.user.email,
+                accessToken: result.access_token,
+            });
+            navigate('/');
+        } catch (error) {
+            
+        }
 
     }
 
