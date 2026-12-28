@@ -22,7 +22,7 @@ export default function Login({
             const result = await signIn(email, password);
             onLogin({
                 email: result.user.email,
-                //accessToken: result.access_token,
+                accessToken: result.access_token,
             });
             navigate('/');
         } catch (error) {

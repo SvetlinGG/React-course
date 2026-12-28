@@ -5,7 +5,7 @@ async function authRequest(path, body, token) {
     const response = await fetch(`${AUTH_URL}${path}`, {
         method: 'POST',
         headers: {
-            'apikeys': apiKey,
+            'apikey': apiKey,
             'Content-Type': 'application/json',
             ...(token && { 'Authorization': `Bearer ${token}` }),
         },

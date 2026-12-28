@@ -24,18 +24,18 @@ export default function Register({
 
         try {
             const result = await signUp(email, password, fullName);
+
             onRegister({
                 email: result.user.email,
                 fullName: result.user.user_metadata.full_name,
                 accessToken: result.access_token,
             })
             navigate('/');
+            
         } catch (error) {
             alert(error.message)
         }
 
-        
-        
     }
 
 
