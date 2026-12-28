@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { signIn } from '../util/auth';
 
 export default function Login({
-    user,
+    //user,
     onLogin
 }) {
 
@@ -22,7 +22,7 @@ export default function Login({
             });
             navigate('/');
         } catch (error) {
-            
+            return alert(error.message)
         }
 
     }
@@ -32,7 +32,7 @@ export default function Login({
         <section className="panel auth">
             <h2>Welcome back</h2>
             <p className="subtitle">Log in to your account</p>
-            <form>
+            <form action={loginHandler}>
                 <label htmlFor="login-email">Email</label>
                 <input
                     id="login-email"
