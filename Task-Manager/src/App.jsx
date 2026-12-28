@@ -33,7 +33,7 @@ function App() {
         <LeftSidebar />
       <Routes>
         <Route path='/' element={<TaskList />} />
-        <Route path='/login' element={<Login />} />
+        <Route path='/login' element={<Login onLogin={userAuthHandler} user={user} />} />
         <Route path='/register' element={<Register onRegister={userAuthHandler} user={user} />} />
         <Route path='/logout' element={<Logout onLogout={logoutHandler} />} />
       </Routes>

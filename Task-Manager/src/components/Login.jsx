@@ -1,4 +1,4 @@
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { Link } from 'react-router';
 
 export default function Login() {
@@ -6,7 +6,7 @@ export default function Login() {
     const navigate = useNavigate();
 
     const loginHandler = async () => {
-        
+
     }
 
     
