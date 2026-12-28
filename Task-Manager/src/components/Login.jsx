@@ -14,6 +14,10 @@ export default function Login({
         const email = formData.get('email');
         const password = formData.get('password');
 
+        if (!email || !password){
+            return alert("All fields are required!")
+        }
+
         try {
             const result = await signIn(email, password);
             onLogin({
